@@ -11,12 +11,12 @@
 
  </p>
 
-  <a href="https://www.linkedin.com/in/farin-khodam-mohammadi-846948201/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="mailto:farinkhodam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email">
-  </a>
+   <img
+    src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
+    alt="Computational Biotech Research"
+    width="65%"
+    style="max-height: 300px; object-fit: contain;"
+  />
 
 </div>
 
