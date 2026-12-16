@@ -8,11 +8,11 @@
 </div>
 
 
-- 🔭 I’m currently working on **I’m currently exploring computational methods in drug discovery and molecular research.**
+- 🔭 **I’m currently exploring computational methods in drug discovery and molecular research.**
 
-- 🌱 I’m currently learning **I’m currently learning Python, bioinformatics, molecular modeling, and computational approaches to drug discovery.**
+- 🌱 **I’m currently learning Python, bioinformatics, molecular modeling, and computational approaches to drug discovery.**
 
-- 👯 I’m looking to collaborate on **I’m looking to collaborate on projects in nanobiotechnology, bioinformatics, and computational drug discovery.**
+- 👯 **I’m looking to collaborate on projects in nanobiotechnology, bioinformatics, and computational drug discovery.**
 
 - 📫 How to reach me **farinkhodam@gmail.com**
 
