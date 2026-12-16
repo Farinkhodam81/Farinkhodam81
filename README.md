@@ -4,8 +4,9 @@
 <div align="center">
   <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
        alt="Neon Biotech Lab - Molecular Discovery"
-       width="100%">
+       width="75%">
 </div>
+
 
 - 🔭 **I’m currently exploring computational methods in drug discovery and molecular research.**
 
