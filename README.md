@@ -9,10 +9,7 @@
     and Computational Approaches in Biomedical Research
 <div align="center">
 
-  <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
-       alt="Computational Biotech Research"
-       width="75%">
-  </p>
+ </p>
 
   <a href="https://www.linkedin.com/in/farin-khodam-mohammadi-846948201/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
@@ -22,6 +19,10 @@
   </a>
 
 </div>
+
+  <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
+       alt="Computational Biotech Research"
+       width="60%">
 
 ---
 
