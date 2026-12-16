@@ -1,7 +1,11 @@
 <h1 align="center">Hi 👋, I'm Farin Khodam</h1>
 <h3 align="center">A nanobiotechnology student exploring computational approaches in biomedical sciences.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=farinkhodam81&label=Profile%20views&color=0e75b6&style=flat" alt="farinkhodam81" /> </p>
+<div align="center">
+  <img src="assets/biotech-research.gif"
+       alt="Computational Biotech Research"
+       width="100%">
+</div>
 
 - 🔭 I’m currently working on **I’m currently exploring computational methods in drug discovery and molecular research.**
 
