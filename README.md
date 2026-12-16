@@ -2,10 +2,11 @@
 <h3 align="center">A nanobiotechnology student exploring computational approaches in biomedical sciences.</h3>
 
 <div align="center">
-  <img src="assets/biotech-research.gif"
+  <img src="./assets/biotech-research.gif"
        alt="Computational Biotech Research"
        width="100%">
 </div>
+
 
 - 🔭 I’m currently working on **I’m currently exploring computational methods in drug discovery and molecular research.**
 
