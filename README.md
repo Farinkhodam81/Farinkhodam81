@@ -20,10 +20,6 @@
 
 </div>
 
-  <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
-       alt="Computational Biotech Research"
-       width="75%">
-
 ---
 
 ## 🧬 About Me
