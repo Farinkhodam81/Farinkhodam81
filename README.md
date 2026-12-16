@@ -1,11 +1,4 @@
-
-<div align="center">
-
-  <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
-       alt="Computational Biotech Research"
-       width="75%">
-
-  <h1>Hi, I'm Farin 👋</h1>
+<h1>Hi, I'm Farin 👋</h1>
 
   <h3>
     Nanobiotechnology Student | Medical Laboratory Science Graduate
@@ -14,6 +7,11 @@
   <p>
     Exploring Protein Modeling, Structural Bioinformatics,
     and Computational Approaches in Biomedical Research
+<div align="center">
+
+  <img src="./Neon%20Biotech%20Lab_%20Molecular%20Discovery.gif"
+       alt="Computational Biotech Research"
+       width="75%">
   </p>
 
   <a href="https://www.linkedin.com/in/farin-khodam-mohammadi-846948201/">
